@@ -7,4 +7,15 @@ imagealt: Image of the chainsaw that our group takes apart.
 ---
 
 
-In this dissection, we were provided with a chainsaw to take apart to learn about how it works.
+This was a class project to take apart a chainsaw and analyze a fluid component in it. We chose to analyze its carburetor. It was completed by JJ Bellinghieri, Calvin Stern, Ben Sedran, Joey D’Arcangelo and Ronan Alo. Our dissection process began when JJ removed the housing for the chainsaw. Ben the guide bar and throttle. Ronan then took apart the engine. Joey and myself removed the carburetor, fly wheel, and spark plug from the engine. JJ Joey and myself then came back and disassembled the carburetor and JJ and Joey sawed it in half so we had access to a cross section of the Venturi. To make the dissection video we all wrote the script together, Ben, JJ, Joey, and I researched the carburetor in the book “small gas engines” by Alfred C Roth, focusing on the venturi and fuel injection with an emphasis on the high and low speed needle valves, Joey recorded clips for the video, and Ronan edited the videos.
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 24px 0;">
+  <iframe
+    src="https://www.youtube.com/embed/yjg3w1VkN18"
+    title="Chainsaw Carburetor Dissection"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
