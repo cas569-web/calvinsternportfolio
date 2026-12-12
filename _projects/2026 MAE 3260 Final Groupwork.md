@@ -1,7 +1,7 @@
 ---
 layout: project
 title: System Dynamics Toothbrush Dissection
-description: Class project with Graphs
+description: Dissection of an Oral-B electric toothrbush including an analysis of the system dynamics invovled in the toothbrush design.
 technologies:
   - Slo-motion Video
 
