@@ -6,13 +6,13 @@ title: Analysis of Functions
 description: Class project with Graphs
 technologies:
   - MATLAB
-  - Python
-featured: false
+
+
 ---
 
 ## Project Overview
 
-This project analyzes and graphs standard mathematical functions using MATLAB and Python.
+This project analyzes the system dynamics of an electric toothrush.
 
 ## Project Report
 
