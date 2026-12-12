@@ -1,11 +1,9 @@
 ---
-
----
 layout: project
-title: Analysis of Functions
+title: System Dynamics Toothbrush Dissection
 description: Class project with Graphs
 technologies:
-  - MATLAB
+  - Slo-motion Video
 
 
 ---
