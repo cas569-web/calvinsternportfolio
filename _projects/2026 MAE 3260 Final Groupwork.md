@@ -1,10 +1,7 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
-technologies:
-  - MATLAB
-  - Python
+title: MAE 3260 Final Groupwork
+description: Class project groupmates
 featured: false   # change to true to always show this project on your home page
 <iframe src="{{ '/assets/images/MAE3260_FinalGroupWork_Report.pdf' | relative_url }}" width="100%" height="800px" style="border: none;">
 </iframe>
