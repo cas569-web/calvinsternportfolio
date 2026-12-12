@@ -1,6 +1,6 @@
 ---
 layout: project
-title: System Dynamics Toothbrush Dissection\
+title: System Dynamics Toothbrush Dissection
 image: assets/images/GUEST_5db3875c-5fa7-4efc-bc8e-f4d33cb0b309.avif
 description: Dissection of an Oral-B electric toothrbush including an analysis of the system dynamics invovled in the toothbrush design.
 technologies:
